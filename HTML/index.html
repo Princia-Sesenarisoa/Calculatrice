@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <input id="display" type="text"  placeholder="0" readonly > <br> <br>
+    
+        <div>
+
+            <button onclick="clearAll()" id="AC">AC</button>        
+            <button onclick="clearOne()">Del</button>
+            <button onclick="appuyer('%')">%</button>
+            <button onclick="appuyer('/')" class="signe">/</button> <br> <br>
+
+            <button onclick="appuyer('7')">7</button>
+            <button onclick="appuyer('8')">8</button>
+            <button onclick="appuyer('9')">9</button>
+            <button onclick="appuyer('*')" class="signe">*</button><br> <br>
+
+            <button onclick="appuyer('4')">4</button>
+            <button onclick="appuyer('5')">5</button> 
+            <button onclick="appuyer('6')">6</button>
+            <button onclick="appuyer('-')" class="signe">-</button><br> <br>
+
+            <button onclick="appuyer('1')">1</button>
+            <button onclick="appuyer('2')">2</button> 
+            <button onclick="appuyer('3')">3</button>
+            <button onclick="appuyer('+')"class="signe">+</button><br> <br>
+
+            <button onclick="appuyer('1')" id="vide">&</button>
+            <button id="zero" onclick="appuyer('0')" >0</button>
+            <button onclick="appuyer('.')" >.</button>
+            <button onclick="calculer()" id="egal">=</button>
+
+        </div>
+    
+    </div>
+
+    <script src="../JS/script.js"></script>
+    
+</body>
+</html>
